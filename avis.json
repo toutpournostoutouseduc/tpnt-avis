@@ -1,0 +1,49 @@
+{
+  "maj": "2026-12-22",
+  "note": 5.0,
+  "nombre": 6,
+  "avis": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSRmRHaGtjbkJMVlVVMFV6Qk9NbGxCWkdGblQyYxAB",
+      "nom": "Béatrice P.",
+      "chien": "Nala",
+      "note": 5,
+      "texte": "Nous sommes ravis d avoir fait appel a Stéphane pour nous accompagner avec Nala qui vivait tres difficilement les moments de séparation. Grâce a ses conseils pertinents, son écoute et son approche adaptée a notre chienne, nous avons constaté de très beaux progrès. Stephane a su nous guider avec des conseils concrets et adaptés, tout en respectant le rythme de Nala. Un accompagnement vraiment bénéfique que nous recommandons sans hésitation. Nala est aujourd'hui beaucoup plus apaisée lorsqu'elle reste seule: elle ne pleure plus et ne gratte plus a la porte comme elle le faisait auparavant. Un grand merci pour votre aide."
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkemFWcDJNMVpsVkdOcVRFbGtaa05WU25OeWMyYxAB",
+      "nom": "Mathys M.",
+      "chien": "",
+      "note": 5,
+      "texte": "Nous recommandons vivement cet accompagnement ! Nous avons fait appel à ses services pour résoudre un problème d’anxiété de séparation chez notre chienne. Les conseils ont été très efficaces et portent déjà leurs fruits. Nous constatons de réels progrès au quotidien. Un accompagnement de qualité, avec de très bons conseils et une approche adaptée. Merci encore !"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25Jd1RVMXdkbUpQYW5aVVp6WjJOMk5FUkd4blVtYxAB",
+      "nom": "Cloé T.",
+      "chien": "Max",
+      "note": 5,
+      "texte": "Merci Stéphane !! Stéphane nous a permit de trouver un bon équilibre dans notre foyer. Il a su nous rassurer et nous proposer des exercices pour Max (notre schnauzer) afin d’éliminer son agressivité face aux autres chiens. Merci merci merci 🐾"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGa2FHeDVMVzVJTjJZemNEVmhiM3BNVEc4NVZHYxAB",
+      "nom": "Flo H.",
+      "chien": "Tequila",
+      "note": 5,
+      "texte": "Un grand merci à Stephane pour son aide. les promenades avec Tequila sont redevenues un plaisir !"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25SVVoySnRiRWt0VW5NMVVYVlhiMGt5VEY5TFJYYxAB",
+      "nom": "Florence J.",
+      "chien": "",
+      "note": 5,
+      "texte": ""
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT2t4VVJrWjBWREpYUzNkVlNFbHZlRXRJWW10amRYYxAB",
+      "nom": "Madeleine S.",
+      "chien": "Boogie",
+      "note": 5,
+      "texte": ""
+    }
+  ]
+}

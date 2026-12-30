@@ -1,8 +1,22 @@
 {
-  "maj": "2026-12-22",
+  "maj": "2026-12-30",
   "note": 5.0,
-  "nombre": 6,
+  "nombre": 8,
   "avis": [
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT21oU1VXMVJRMmhDVlVkNFRVaGFUamQ0Y0c1T2VVRRAB",
+      "nom": "Arman H.",
+      "chien": "Baloo",
+      "note": 5,
+      "texte": "Grâce à Mr Houdayer nous avons pu retrouver de la tranquillité et de la confiance en Baloo, là où nous pensions être dans une impasse, il a su nous accompagner sans nous juger. Merci ! Je recommande à tout les propriétaires qui se sentiraient perdus avec leur chien"
+    },
+    {
+      "id": "Ci9DQUlRQUNvZENodHljRjlvT25CblZWUnRhak5sWjNSTldWaGxjQzFDUkhWaWMwRRAB",
+      "nom": "Helena",
+      "chien": "Mimi",
+      "note": 5,
+      "texte": "Un grand merci à Stéphane pour son professionnalisme, sa disponibilité et son écoute envers notre famille et notre petite Mimi !!"
+    },
     {
       "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSRmRHaGtjbkJMVlVVMFV6Qk9NbGxCWkdGblQyYxAB",
       "nom": "Béatrice P.",
